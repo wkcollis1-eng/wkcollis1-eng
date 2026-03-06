@@ -1,0 +1,36 @@
+# William Collis
+
+**Residential Energy Systems & Data-Driven Home Automation**
+
+I build, instrument, and analyze residential energy systems with engineering-grade rigor. My projects combine DIY hardware, statistical analysis, and open data.
+
+---
+
+## Projects
+
+### ⚡ [LiFePO₄ Battery Bank Study](https://github.com/wkcollis1-eng/Lifepo4-Battery-Banks)
+500Ah DIY battery bank with 130+ days of continuous monitoring. Validates "architectural immunity" hypothesis for mixed-brand parallel cells. Includes 712k high-frequency samples, reproducible analysis scripts, and open datasets.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18452542.svg)](https://doi.org/10.5281/zenodo.18452542)
+
+### 🔌 [DIY LiFePO₄ UPS](https://github.com/wkcollis1-eng/DIY-LiFePO4-UPS)
+12V UPS for Home Assistant and network equipment. Sub-millisecond switchover via MOSFET ideal diode, 8+ hour runtime, Shelly Plus Uni monitoring.
+
+### 🏠 [Home Assistant Config](https://github.com/wkcollis1-eng/home-assistant-config)
+Production Home Assistant configuration implementing statistical process control (±2σ bounds) for HVAC efficiency monitoring. CI/CD validated.
+
+### 📊 [HVAC Performance Baseline](https://github.com/wkcollis1-eng/Residential-HVAC-Performance-Baseline-)
+50-month energy study of a 2,440 ft² home in Connecticut. Establishes diagnostic baselines using verified utility data and runtime telemetry. 42.8 kBTU/ft²-yr (31% better than regional average).
+
+---
+
+## Approach
+
+- **Open data** — Raw datasets published for reproducibility
+- **Statistical rigor** — OLS regression, control charts, uncertainty quantification
+- **Documentation** — Methodology, evidence maps, replication guides
+- **DIY pragmatism** — Cost-effective solutions with measured performance
+
+---
+
+*Connecticut, USA*
