@@ -31,6 +31,13 @@ Production Home Assistant configuration implementing statistical process control
 - **Documentation** — Methodology, evidence maps, replication guides
 - **DIY pragmatism** — Cost-effective solutions with measured performance
 
+## 💝 Support This Work
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/wkcollis1-eng)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/wkcollis)
+
+If these projects or datasets are useful to you, sponsorship funds continued instrumentation, monitoring hardware, and documentation.
+
 ---
 
 *Connecticut, USA*
