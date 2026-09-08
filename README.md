@@ -16,6 +16,9 @@ I build, instrument, and analyze residential energy systems with engineering-gra
 ### 🔌 [DIY LiFePO₄ UPS](https://github.com/wkcollis1-eng/DIY-LiFePO4-UPS)
 12V UPS for Home Assistant and network equipment. Sub-millisecond switchover via MOSFET ideal diode, 8+ hour runtime, Shelly Plus Uni monitoring.
 
+### 📡 [mmWave Presence Lighting Node](https://github.com/wkcollis1-eng/mmwave-presence-node)
+24 GHz radar presence sensing for room lighting — it holds a person who is sitting still in the dark, which a PIR cannot see. HLK-LD2410C radar and a calibrated-lux VEML7700 on a XIAO ESP32-C3 carrier board, ESPHome firmware, control logic in Home Assistant. Custom 44 × 33 mm PCB, full design document with bench-measured corrections, and a documented commissioning and calibration method.
+
 ### 🏠 [Home Assistant Config](https://github.com/wkcollis1-eng/home-assistant-config)
 Production Home Assistant configuration implementing statistical process control (±2σ bounds) for HVAC efficiency monitoring. CI/CD validated.
 
