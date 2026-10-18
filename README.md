@@ -19,6 +19,9 @@ I build, instrument, and analyze residential energy systems with engineering-gra
 ### 📡 [mmWave Presence Lighting Node](https://github.com/wkcollis1-eng/mmwave-presence-node)
 24 GHz radar presence sensing for room lighting — it holds a person who is sitting still in the dark, which a PIR cannot see. HLK-LD2410C radar and a calibrated-lux VEML7700 on a XIAO ESP32-C3 carrier board, ESPHome firmware, control logic in Home Assistant. Custom 44 × 33 mm PCB, full design document with bench-measured corrections, and a documented commissioning and calibration method.
 
+### 🌬️ [CO2 Monitor](https://github.com/wkcollis1-eng/CO2-Monitor)
+NDIR CO2 sensing for two rooms, built to fail visibly: a sensor that stops answering reports a fault instead of a flat, healthy-looking number. Adafruit SCD30 and a XIAO ESP32-C3 in a Hammond 1551V4 enclosure, ESPHome firmware with self-calibration off and a bounded-reboot watchdog, checked by a host-side fault-injection harness. Draft firmware, not yet deployed.
+
 ### 🏠 [Home Assistant Config](https://github.com/wkcollis1-eng/home-assistant-config)
 Production Home Assistant configuration implementing statistical process control (±2σ bounds) for HVAC efficiency monitoring. CI/CD validated.
 
