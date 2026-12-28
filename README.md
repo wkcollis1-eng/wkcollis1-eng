@@ -14,7 +14,7 @@ I build, instrument, and analyze residential energy systems with engineering-gra
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18452542.svg)](https://doi.org/10.5281/zenodo.18452542)
 
 ### 🔌 [DIY LiFePO₄ UPS](https://github.com/wkcollis1-eng/DIY-LiFePO4-UPS)
-12V UPS for Home Assistant and network equipment. Sub-millisecond switchover via MOSFET ideal diode, 8+ hour runtime, Shelly Plus Uni monitoring.
+12V, 10 Ah UPS for a Home Assistant host and cable modem. MOSFET ideal diode switchover (sub-millisecond by design), a custom ESP32-C3 monitor that coulomb-counts every outage, and automatic host shutdown before the battery runs out. Latest full discharge: 1 h 30 min (September 2026), with a capacity shortfall under investigation.
 
 ### 📡 [mmWave Presence Lighting Node](https://github.com/wkcollis1-eng/mmwave-presence-node)
 24 GHz radar presence sensing for room lighting — it holds a person who is sitting still in the dark, which a PIR cannot see. HLK-LD2410C radar and a calibrated-lux VEML7700 on a XIAO ESP32-C3 carrier board, ESPHome firmware, control logic in Home Assistant. Custom 44 × 33 mm PCB, full design document with bench-measured corrections, and a documented commissioning and calibration method.
@@ -29,7 +29,7 @@ Floor-probe water leak sensing for the basement, kitchen and washing machine, bu
 Production Home Assistant configuration implementing statistical process control (±2σ bounds) for HVAC efficiency monitoring. CI/CD validated.
 
 ### 📊 [HVAC Performance Baseline](https://github.com/wkcollis1-eng/Residential-HVAC-Performance-Baseline-)
-50-month energy study of a 2,440 ft² home in Connecticut. Establishes diagnostic baselines using verified utility data and runtime telemetry. 42.8 kBTU/ft²-yr (31% better than regional average).
+57-month energy study of a 2,440 ft² home in Connecticut. Establishes diagnostic baselines using verified utility data and runtime telemetry. 41.7 kBTU/ft²-yr (31% better than regional average).
 
 ---
 
