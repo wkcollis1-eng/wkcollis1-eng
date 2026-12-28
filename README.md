@@ -9,7 +9,7 @@ I build, instrument, and analyze residential energy systems with engineering-gra
 ## Projects
 
 ### ⚡ [LiFePO₄ Battery Bank Study](https://github.com/wkcollis1-eng/Lifepo4-Battery-Banks)
-500Ah DIY battery bank with 301 days of continuous monitoring. Validates "architectural immunity" hypothesis for mixed-brand parallel cells. Includes 712k high-frequency samples, reproducible analysis scripts, and open datasets.
+500Ah DIY battery bank with 301 days of continuous monitoring. Validates "architectural immunity" hypothesis for mixed-brand parallel cells. Quiescent drain measured from 1.79 million INA228 current samples. Includes 712k high-frequency samples, reproducible analysis scripts, and open datasets.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18452542.svg)](https://doi.org/10.5281/zenodo.18452542)
 
