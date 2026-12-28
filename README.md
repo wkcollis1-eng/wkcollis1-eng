@@ -22,6 +22,9 @@ I build, instrument, and analyze residential energy systems with engineering-gra
 ### 🌬️ [CO2 Monitor](https://github.com/wkcollis1-eng/CO2-Monitor)
 NDIR CO2 sensing for two rooms, built to fail visibly: a sensor that stops answering reports a fault instead of a flat, healthy-looking number. Adafruit SCD30 and a XIAO ESP32-C3 in a Hammond 1551V4 enclosure, ESPHome firmware with self-calibration off and a bounded-reboot watchdog, checked by a host-side fault-injection harness. Draft firmware, not yet deployed.
 
+### 💧 [Leak Detector](https://github.com/wkcollis1-eng/Leak-Detector)
+Floor-probe water leak sensing for the basement, kitchen and washing machine, built to tell dry from dead: a cut cable or a probe bolt that loses contact reports a fault, never a dry floor. Four-bolt M8 probe with an end-of-line resistor, read by a XIAO ESP32-C3 on a custom 18 × 22 mm PCB. One shared ESPHome firmware for all three nodes, with the wet/dry/fault logic tested on a PC. Draft firmware, boards not yet built.
+
 ### 🏠 [Home Assistant Config](https://github.com/wkcollis1-eng/home-assistant-config)
 Production Home Assistant configuration implementing statistical process control (±2σ bounds) for HVAC efficiency monitoring. CI/CD validated.
 
